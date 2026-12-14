@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-14T06:23:02.527Z",
+    "updatedAt": "2026-12-14T06:29:28.944Z",
     "updatedBy": "管理者",
     "version": 1
   },
@@ -16430,7 +16430,7 @@
       "archived": true,
       "archivedAt": "2026-06-27T09:42:22.245Z",
       "no": 295,
-      "postOrder": 58,
+      "postOrder": 62,
       "_userSet": {
         "postDate": false,
         "postMark": false,
@@ -33831,12 +33831,12 @@
       "memo": "12/12 長尾さんの投稿スケジュール確認（LINE 制作_天領盃）にTakがOK。撮影はクライアント側。"
     },
     {
-      "id": "tenryohai20270116fruity3",
+      "id": "tenryohai20270206fruity3",
       "channel": "天領盃",
       "staff": "長尾さん",
       "title": "フルーティー第三弾",
       "type": "通常",
-      "postDate": "2027-01-16",
+      "postDate": "2027-02-06",
       "currentStatus": "初稿",
       "material": "",
       "enabledStages": [
@@ -33849,12 +33849,12 @@
         "toukou"
       ],
       "manualStageDates": {
-        "shoko": "2027-01-10",
-        "fb": "2027-01-12",
-        "shuusei": "2027-01-13",
-        "kansei": "2027-01-16",
-        "c_teishutsu": "2027-01-14",
-        "toukou": "2027-01-16"
+        "shoko": "2027-01-31",
+        "fb": "2027-02-02",
+        "shuusei": "2027-02-03",
+        "kansei": "2027-02-06",
+        "c_teishutsu": "2027-02-04",
+        "toukou": "2027-02-06"
       },
       "stageStatuses": {
         "撮影": "完了",
@@ -33887,12 +33887,12 @@
       "memo": "12/12 長尾さんの投稿スケジュール確認（LINE 制作_天領盃）にTakがOK。撮影はクライアント側。"
     },
     {
-      "id": "tenryohai20270123amakuchi3",
+      "id": "tenryohai20270213amakuchi3",
       "channel": "天領盃",
       "staff": "長尾さん",
       "title": "甘口第三弾",
       "type": "通常",
-      "postDate": "2027-01-23",
+      "postDate": "2027-02-13",
       "currentStatus": "初稿",
       "material": "",
       "enabledStages": [
@@ -33905,12 +33905,12 @@
         "toukou"
       ],
       "manualStageDates": {
-        "shoko": "2027-01-17",
-        "fb": "2027-01-19",
-        "shuusei": "2027-01-20",
-        "kansei": "2027-01-23",
-        "c_teishutsu": "2027-01-21",
-        "toukou": "2027-01-23"
+        "shoko": "2027-02-07",
+        "fb": "2027-02-09",
+        "shuusei": "2027-02-10",
+        "kansei": "2027-02-13",
+        "c_teishutsu": "2027-02-11",
+        "toukou": "2027-02-13"
       },
       "stageStatuses": {
         "撮影": "完了",
@@ -33941,6 +33941,234 @@
       "no": 599,
       "postOrder": 57,
       "memo": "12/12 長尾さんの投稿スケジュール確認（LINE 制作_天領盃）にTakがOK。撮影はクライアント側。"
+    },
+    {
+      "id": "tenryohai20270116ranking",
+      "channel": "天領盃",
+      "staff": "長尾さん",
+      "title": "天領盃2026年売上ランキング",
+      "type": "通常",
+      "postDate": "2027-01-16",
+      "currentStatus": "撮影",
+      "material": "",
+      "enabledStages": [
+        "satsuei",
+        "shoko",
+        "fb",
+        "shuusei",
+        "kansei",
+        "c_teishutsu",
+        "toukou"
+      ],
+      "manualStageDates": {
+        "satsuei": "2026-12-23",
+        "shoko": "2027-01-10",
+        "fb": "2027-01-12",
+        "shuusei": "2027-01-13",
+        "kansei": "2027-01-16",
+        "c_teishutsu": "2027-01-14",
+        "toukou": "2027-01-16"
+      },
+      "stageStatuses": {
+        "撮影": "未着手",
+        "初稿": "未着手",
+        "FB": "未着手",
+        "修正": "未着手",
+        "完成": "未着手",
+        "C提出": "未着手",
+        "投稿": "未着手",
+        "企画": "完了",
+        "施工": "完了",
+        "台本": "完了",
+        "FB（施工・台本）": "完了",
+        "アフレコ": "完了",
+        "M提出": "未着手"
+      },
+      "_userSet": {
+        "postDate": true,
+        "postMark": false,
+        "currentStatus": true,
+        "material": false,
+        "stages": {
+          "satsuei": true,
+          "toukou": true
+        }
+      },
+      "archived": false,
+      "no": 600,
+      "postOrder": 58,
+      "memo": "12/14企画会議で決定。12/23撮影予定（クライアント撮影、日程は加登さん確認中）。1月の日付はTakが先方に確認中の仮置き。"
+    },
+    {
+      "id": "tenryohai20270123sakenomy",
+      "channel": "天領盃",
+      "staff": "長尾さん",
+      "title": "sakenomy award 2026を読み解く",
+      "type": "通常",
+      "postDate": "2027-01-23",
+      "currentStatus": "撮影",
+      "material": "",
+      "enabledStages": [
+        "satsuei",
+        "shoko",
+        "fb",
+        "shuusei",
+        "kansei",
+        "c_teishutsu",
+        "toukou"
+      ],
+      "manualStageDates": {
+        "satsuei": "2026-12-23",
+        "shoko": "2027-01-17",
+        "fb": "2027-01-19",
+        "shuusei": "2027-01-20",
+        "kansei": "2027-01-23",
+        "c_teishutsu": "2027-01-21",
+        "toukou": "2027-01-23"
+      },
+      "stageStatuses": {
+        "撮影": "未着手",
+        "初稿": "未着手",
+        "FB": "未着手",
+        "修正": "未着手",
+        "完成": "未着手",
+        "C提出": "未着手",
+        "投稿": "未着手",
+        "企画": "完了",
+        "施工": "完了",
+        "台本": "完了",
+        "FB（施工・台本）": "完了",
+        "アフレコ": "完了",
+        "M提出": "未着手"
+      },
+      "_userSet": {
+        "postDate": true,
+        "postMark": false,
+        "currentStatus": true,
+        "material": false,
+        "stages": {
+          "satsuei": true,
+          "toukou": true
+        }
+      },
+      "archived": false,
+      "no": 601,
+      "postOrder": 59,
+      "memo": "12/14企画会議で決定。12/23撮影予定（クライアント撮影、日程は加登さん確認中）。1月の日付はTakが先方に確認中の仮置き。"
+    },
+    {
+      "id": "tenryohai20270130sakenojin",
+      "channel": "天領盃",
+      "staff": "長尾さん",
+      "title": "酒の陣2027 徹底攻略ガイド",
+      "type": "通常",
+      "postDate": "2027-01-30",
+      "currentStatus": "撮影",
+      "material": "",
+      "enabledStages": [
+        "satsuei",
+        "shoko",
+        "fb",
+        "shuusei",
+        "kansei",
+        "c_teishutsu",
+        "toukou"
+      ],
+      "manualStageDates": {
+        "satsuei": "2026-12-23",
+        "shoko": "2027-01-24",
+        "fb": "2027-01-26",
+        "shuusei": "2027-01-27",
+        "kansei": "2027-01-30",
+        "c_teishutsu": "2027-01-28",
+        "toukou": "2027-01-30"
+      },
+      "stageStatuses": {
+        "撮影": "未着手",
+        "初稿": "未着手",
+        "FB": "未着手",
+        "修正": "未着手",
+        "完成": "未着手",
+        "C提出": "未着手",
+        "投稿": "未着手",
+        "企画": "完了",
+        "施工": "完了",
+        "台本": "完了",
+        "FB（施工・台本）": "完了",
+        "アフレコ": "完了",
+        "M提出": "未着手"
+      },
+      "_userSet": {
+        "postDate": true,
+        "postMark": false,
+        "currentStatus": true,
+        "material": false,
+        "stages": {
+          "satsuei": true,
+          "toukou": true
+        }
+      },
+      "archived": false,
+      "no": 602,
+      "postOrder": 60,
+      "memo": "12/14企画会議で決定。12/23撮影予定（クライアント撮影、日程は加登さん確認中）。"
+    },
+    {
+      "id": "tenryohai20270220izakaya",
+      "channel": "天領盃",
+      "staff": "長尾さん",
+      "title": "居酒屋で失敗しないお酒の選び方",
+      "type": "通常",
+      "postDate": "2027-02-20",
+      "currentStatus": "撮影",
+      "material": "",
+      "enabledStages": [
+        "satsuei",
+        "shoko",
+        "fb",
+        "shuusei",
+        "kansei",
+        "c_teishutsu",
+        "toukou"
+      ],
+      "manualStageDates": {
+        "satsuei": "2026-12-23",
+        "shoko": "2027-02-14",
+        "fb": "2027-02-16",
+        "shuusei": "2027-02-17",
+        "kansei": "2027-02-20",
+        "c_teishutsu": "2027-02-18",
+        "toukou": "2027-02-20"
+      },
+      "stageStatuses": {
+        "撮影": "未着手",
+        "初稿": "未着手",
+        "FB": "未着手",
+        "修正": "未着手",
+        "完成": "未着手",
+        "C提出": "未着手",
+        "投稿": "未着手",
+        "企画": "完了",
+        "施工": "完了",
+        "台本": "完了",
+        "FB（施工・台本）": "完了",
+        "アフレコ": "完了",
+        "M提出": "未着手"
+      },
+      "_userSet": {
+        "postDate": true,
+        "postMark": false,
+        "currentStatus": true,
+        "material": false,
+        "stages": {
+          "satsuei": true,
+          "toukou": true
+        }
+      },
+      "archived": false,
+      "no": 603,
+      "postOrder": 61,
+      "memo": "12/14企画会議で決定。12/23撮影予定（クライアント撮影、日程は加登さん確認中）。"
     }
   ]
 }
