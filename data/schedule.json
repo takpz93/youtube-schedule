@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-14T06:22:43.482Z",
+    "updatedAt": "2026-12-14T06:23:02.527Z",
     "updatedBy": "管理者",
     "version": 1
   },
@@ -33719,12 +33719,12 @@
       "postOrder": 130
     },
     {
-      "id": "tenryohai20261225inshou",
+      "id": "tenryohai20261226inshou",
       "channel": "天領盃",
       "staff": "長尾さん",
       "title": "2026年で印象に残ったお酒",
       "type": "通常",
-      "postDate": "2026-12-25",
+      "postDate": "2026-12-26",
       "currentStatus": "初稿",
       "material": "",
       "enabledStages": [
@@ -33737,12 +33737,12 @@
         "toukou"
       ],
       "manualStageDates": {
-        "shoko": "2026-12-19",
-        "fb": "2026-12-21",
-        "shuusei": "2026-12-22",
-        "kansei": "2026-12-25",
-        "c_teishutsu": "2026-12-23",
-        "toukou": "2026-12-25"
+        "shoko": "2026-12-20",
+        "fb": "2026-12-22",
+        "shuusei": "2026-12-23",
+        "kansei": "2026-12-26",
+        "c_teishutsu": "2026-12-24",
+        "toukou": "2026-12-26"
       },
       "stageStatuses": {
         "撮影": "完了",
@@ -33775,12 +33775,12 @@
       "memo": "12/12 長尾さんの投稿スケジュール確認（LINE 制作_天領盃）にTakがOK。撮影はクライアント側。"
     },
     {
-      "id": "tenryohai20270108chumoku",
+      "id": "tenryohai20270109chumoku",
       "channel": "天領盃",
       "staff": "長尾さん",
       "title": "2027年注目の蔵",
       "type": "通常",
-      "postDate": "2027-01-08",
+      "postDate": "2027-01-09",
       "currentStatus": "初稿",
       "material": "",
       "enabledStages": [
@@ -33793,12 +33793,12 @@
         "toukou"
       ],
       "manualStageDates": {
-        "shoko": "2027-01-02",
-        "fb": "2027-01-04",
-        "shuusei": "2027-01-05",
-        "kansei": "2027-01-08",
-        "c_teishutsu": "2027-01-06",
-        "toukou": "2027-01-08"
+        "shoko": "2027-01-03",
+        "fb": "2027-01-05",
+        "shuusei": "2027-01-06",
+        "kansei": "2027-01-09",
+        "c_teishutsu": "2027-01-07",
+        "toukou": "2027-01-09"
       },
       "stageStatuses": {
         "撮影": "完了",
@@ -33831,12 +33831,12 @@
       "memo": "12/12 長尾さんの投稿スケジュール確認（LINE 制作_天領盃）にTakがOK。撮影はクライアント側。"
     },
     {
-      "id": "tenryohai20270115fruity3",
+      "id": "tenryohai20270116fruity3",
       "channel": "天領盃",
       "staff": "長尾さん",
       "title": "フルーティー第三弾",
       "type": "通常",
-      "postDate": "2027-01-15",
+      "postDate": "2027-01-16",
       "currentStatus": "初稿",
       "material": "",
       "enabledStages": [
@@ -33849,12 +33849,12 @@
         "toukou"
       ],
       "manualStageDates": {
-        "shoko": "2027-01-09",
-        "fb": "2027-01-11",
-        "shuusei": "2027-01-12",
-        "kansei": "2027-01-15",
-        "c_teishutsu": "2027-01-13",
-        "toukou": "2027-01-15"
+        "shoko": "2027-01-10",
+        "fb": "2027-01-12",
+        "shuusei": "2027-01-13",
+        "kansei": "2027-01-16",
+        "c_teishutsu": "2027-01-14",
+        "toukou": "2027-01-16"
       },
       "stageStatuses": {
         "撮影": "完了",
@@ -33887,12 +33887,12 @@
       "memo": "12/12 長尾さんの投稿スケジュール確認（LINE 制作_天領盃）にTakがOK。撮影はクライアント側。"
     },
     {
-      "id": "tenryohai20270122amakuchi3",
+      "id": "tenryohai20270123amakuchi3",
       "channel": "天領盃",
       "staff": "長尾さん",
       "title": "甘口第三弾",
       "type": "通常",
-      "postDate": "2027-01-22",
+      "postDate": "2027-01-23",
       "currentStatus": "初稿",
       "material": "",
       "enabledStages": [
@@ -33905,12 +33905,12 @@
         "toukou"
       ],
       "manualStageDates": {
-        "shoko": "2027-01-16",
-        "fb": "2027-01-18",
-        "shuusei": "2027-01-19",
-        "kansei": "2027-01-22",
-        "c_teishutsu": "2027-01-20",
-        "toukou": "2027-01-22"
+        "shoko": "2027-01-17",
+        "fb": "2027-01-19",
+        "shuusei": "2027-01-20",
+        "kansei": "2027-01-23",
+        "c_teishutsu": "2027-01-21",
+        "toukou": "2027-01-23"
       },
       "stageStatuses": {
         "撮影": "完了",
