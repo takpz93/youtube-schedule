@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-18T07:52:38.098Z",
+    "updatedAt": "2026-12-18T08:20:16.769Z",
     "updatedBy": "管理者",
     "version": 1
   },
@@ -31890,7 +31890,7 @@
       "staff": "加畑さん(MEK)",
       "title": "ヘッドライト 8回研磨",
       "type": "通常",
-      "postDate": "2027-01-09",
+      "postDate": "2027-01-16",
       "currentStatus": "初稿",
       "material": "https://104.gigafile.nu/0205-7c70bceb29a22a61fe6d3239f59256f0",
       "enabledStages": [
@@ -31906,12 +31906,12 @@
       "manualStageDates": {
         "kikaku": "2026-10-27",
         "satsuei": "2026-10-27",
-        "shoko": "2027-01-05",
-        "fb": "2027-01-06",
-        "shuusei": "2027-01-07",
-        "kansei": "2027-01-07",
-        "c_teishutsu": "2027-01-07",
-        "toukou": "2027-01-09"
+        "shoko": "2027-01-12",
+        "fb": "2027-01-13",
+        "shuusei": "2027-01-14",
+        "kansei": "2027-01-14",
+        "c_teishutsu": "2027-01-14",
+        "toukou": "2027-01-16"
       },
       "stageStatuses": {
         "企画": "完了",
@@ -31943,7 +31943,7 @@
       },
       "archived": false,
       "no": 566,
-      "postOrder": 91,
+      "postOrder": 88,
       "memo": "10/13撮影。素材 https://128.gigafile.nu/0122-5486d33489bfffdc08e7ffcd9d7a64d3"
     },
     {
@@ -32962,7 +32962,7 @@
       "staff": "加畑さん(MEK)",
       "title": "雨の日の洗車",
       "type": "通常",
-      "postDate": "2026-12-19",
+      "postDate": "2027-01-23",
       "currentStatus": "初稿",
       "material": "https://104.gigafile.nu/0205-7c70bceb29a22a61fe6d3239f59256f0",
       "enabledStages": [
@@ -32978,12 +32978,12 @@
       "manualStageDates": {
         "kikaku": "2026-11-13",
         "satsuei": "2026-11-13",
-        "shoko": "2026-12-15",
-        "fb": "2026-12-16",
-        "shuusei": "2026-12-17",
-        "kansei": "2026-12-17",
-        "c_teishutsu": "2026-12-17",
-        "toukou": "2026-12-19"
+        "shoko": "2027-01-19",
+        "fb": "2027-01-20",
+        "shuusei": "2027-01-21",
+        "kansei": "2027-01-21",
+        "c_teishutsu": "2027-01-21",
+        "toukou": "2027-01-23"
       },
       "stageStatuses": {
         "企画": "完了",
@@ -33015,7 +33015,7 @@
       },
       "archived": false,
       "no": 583,
-      "postOrder": 88,
+      "postOrder": 89,
       "memo": "11/13 Takより素材共有（ギガファイル便・2/21まで）。素材 https://43.gigafile.nu/0221-5abf1d9f5e3acb63389561fce81ca48a"
     },
     {
@@ -33139,7 +33139,7 @@
       },
       "archived": false,
       "no": 585,
-      "postOrder": 89,
+      "postOrder": 90,
       "memo": "11/13 Takより素材共有（ギガファイル便・2/21まで）。素材 https://43.gigafile.nu/0221-c420c92acbb14449e498c3f498b91625"
     },
     {
@@ -34227,7 +34227,7 @@
       },
       "archived": false,
       "no": 604,
-      "postOrder": 90,
+      "postOrder": 91,
       "memo": "12/18 Takの決定で12/26投稿に追加。撮影の有無・素材・担当は未確認。"
     }
   ]
