@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-14T06:29:28.944Z",
+    "updatedAt": "2026-12-18T07:50:48.943Z",
     "updatedBy": "管理者",
     "version": 1
   },
@@ -31890,7 +31890,7 @@
       "staff": "加畑さん(MEK)",
       "title": "ヘッドライト 8回研磨",
       "type": "通常",
-      "postDate": "2026-12-12",
+      "postDate": "2027-01-09",
       "currentStatus": "初稿",
       "material": "https://104.gigafile.nu/0205-7c70bceb29a22a61fe6d3239f59256f0",
       "enabledStages": [
@@ -31906,12 +31906,12 @@
       "manualStageDates": {
         "kikaku": "2026-10-27",
         "satsuei": "2026-10-27",
-        "shoko": "2026-12-08",
-        "fb": "2026-12-09",
-        "shuusei": "2026-12-10",
-        "kansei": "2026-12-10",
-        "c_teishutsu": "2026-12-10",
-        "toukou": "2026-12-12"
+        "shoko": "2027-01-05",
+        "fb": "2027-01-06",
+        "shuusei": "2027-01-07",
+        "kansei": "2027-01-07",
+        "c_teishutsu": "2027-01-07",
+        "toukou": "2027-01-09"
       },
       "stageStatuses": {
         "企画": "完了",
@@ -33086,7 +33086,7 @@
       "staff": "加畑さん(MEK)",
       "title": "クルザード ピアノブラック",
       "type": "通常",
-      "postDate": "2027-01-02",
+      "postDate": "2026-12-19",
       "currentStatus": "初稿",
       "material": "https://104.gigafile.nu/0205-7c70bceb29a22a61fe6d3239f59256f0",
       "enabledStages": [
@@ -33102,12 +33102,12 @@
       "manualStageDates": {
         "kikaku": "2026-11-13",
         "satsuei": "2026-11-13",
-        "shoko": "2026-12-29",
-        "fb": "2026-12-30",
-        "shuusei": "2026-12-31",
-        "kansei": "2026-12-31",
-        "c_teishutsu": "2026-12-31",
-        "toukou": "2027-01-02"
+        "shoko": "2026-12-15",
+        "fb": "2026-12-16",
+        "shuusei": "2026-12-17",
+        "kansei": "2026-12-17",
+        "c_teishutsu": "2026-12-17",
+        "toukou": "2026-12-19"
       },
       "stageStatuses": {
         "企画": "完了",
@@ -33883,7 +33883,7 @@
       },
       "archived": false,
       "no": 598,
-      "postOrder": 56,
+      "postOrder": 59,
       "memo": "12/12 長尾さんの投稿スケジュール確認（LINE 制作_天領盃）にTakがOK。撮影はクライアント側。"
     },
     {
@@ -33939,7 +33939,7 @@
       },
       "archived": false,
       "no": 599,
-      "postOrder": 57,
+      "postOrder": 60,
       "memo": "12/12 長尾さんの投稿スケジュール確認（LINE 制作_天領盃）にTakがOK。撮影はクライアント側。"
     },
     {
@@ -33996,7 +33996,7 @@
       },
       "archived": false,
       "no": 600,
-      "postOrder": 58,
+      "postOrder": 56,
       "memo": "12/14企画会議で決定。12/23撮影予定（クライアント撮影、日程は加登さん確認中）。1月の日付はTakが先方に確認中の仮置き。"
     },
     {
@@ -34053,7 +34053,7 @@
       },
       "archived": false,
       "no": 601,
-      "postOrder": 59,
+      "postOrder": 57,
       "memo": "12/14企画会議で決定。12/23撮影予定（クライアント撮影、日程は加登さん確認中）。1月の日付はTakが先方に確認中の仮置き。"
     },
     {
@@ -34110,7 +34110,7 @@
       },
       "archived": false,
       "no": 602,
-      "postOrder": 60,
+      "postOrder": 58,
       "memo": "12/14企画会議で決定。12/23撮影予定（クライアント撮影、日程は加登さん確認中）。"
     },
     {
@@ -34169,6 +34169,66 @@
       "no": 603,
       "postOrder": 61,
       "memo": "12/14企画会議で決定。12/23撮影予定（クライアント撮影、日程は加登さん確認中）。"
+    },
+    {
+      "id": "sumisyou20261226musubi",
+      "channel": "SUMISYOU",
+      "staff": "加畑さん(MEK)",
+      "title": "MUSUBI BASE",
+      "type": "通常",
+      "postDate": "2026-12-26",
+      "currentStatus": "企画",
+      "material": "",
+      "enabledStages": [
+        "kikaku",
+        "satsuei",
+        "shoko",
+        "fb",
+        "shuusei",
+        "kansei",
+        "c_teishutsu",
+        "toukou"
+      ],
+      "manualStageDates": {
+        "shoko": "2026-12-22",
+        "fb": "2026-12-23",
+        "shuusei": "2026-12-24",
+        "kansei": "2026-12-24",
+        "c_teishutsu": "2026-12-24",
+        "toukou": "2026-12-26"
+      },
+      "stageStatuses": {
+        "企画": "未着手",
+        "撮影": "未着手",
+        "施工": "未着手",
+        "台本": "未着手",
+        "FB（施工・台本）": "未着手",
+        "アフレコ": "未着手",
+        "初稿": "未着手",
+        "FB": "未着手",
+        "修正": "未着手",
+        "完成": "未着手",
+        "M提出": "未着手",
+        "C提出": "未着手",
+        "投稿": "未着手"
+      },
+      "_userSet": {
+        "postDate": true,
+        "postMark": false,
+        "currentStatus": true,
+        "material": false,
+        "stages": {
+          "toukou": true,
+          "kikaku": true,
+          "satsuei": true,
+          "shoko": true,
+          "fb": true
+        }
+      },
+      "archived": false,
+      "no": 604,
+      "postOrder": 92,
+      "memo": "12/18 Takの決定で12/26投稿に追加。撮影の有無・素材・担当は未確認。"
     }
   ]
 }
