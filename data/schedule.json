@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-18T07:50:48.943Z",
+    "updatedAt": "2026-12-18T07:52:38.098Z",
     "updatedBy": "管理者",
     "version": 1
   },
@@ -31943,7 +31943,7 @@
       },
       "archived": false,
       "no": 566,
-      "postOrder": 88,
+      "postOrder": 91,
       "memo": "10/13撮影。素材 https://128.gigafile.nu/0122-5486d33489bfffdc08e7ffcd9d7a64d3"
     },
     {
@@ -33015,7 +33015,7 @@
       },
       "archived": false,
       "no": 583,
-      "postOrder": 89,
+      "postOrder": 88,
       "memo": "11/13 Takより素材共有（ギガファイル便・2/21まで）。素材 https://43.gigafile.nu/0221-5abf1d9f5e3acb63389561fce81ca48a"
     },
     {
@@ -33024,7 +33024,7 @@
       "staff": "加畑さん(MEK)",
       "title": "プロが使い続けてるクルザード商品",
       "type": "通常",
-      "postDate": "2026-12-26",
+      "postDate": "2027-01-09",
       "currentStatus": "初稿",
       "material": "https://104.gigafile.nu/0205-7c70bceb29a22a61fe6d3239f59256f0",
       "enabledStages": [
@@ -33040,12 +33040,12 @@
       "manualStageDates": {
         "kikaku": "2026-11-13",
         "satsuei": "2026-11-13",
-        "shoko": "2026-12-22",
-        "fb": "2026-12-23",
-        "shuusei": "2026-12-24",
-        "kansei": "2026-12-24",
-        "c_teishutsu": "2026-12-24",
-        "toukou": "2026-12-26"
+        "shoko": "2027-01-05",
+        "fb": "2027-01-06",
+        "shuusei": "2027-01-07",
+        "kansei": "2027-01-07",
+        "c_teishutsu": "2027-01-07",
+        "toukou": "2027-01-09"
       },
       "stageStatuses": {
         "企画": "完了",
@@ -33077,7 +33077,7 @@
       },
       "archived": false,
       "no": 584,
-      "postOrder": 90,
+      "postOrder": 92,
       "memo": "11/13 Takより素材共有（ギガファイル便・2/21まで）。素材 https://43.gigafile.nu/0221-28b93343343dfaa00ca4daa71c8e4abd"
     },
     {
@@ -33139,7 +33139,7 @@
       },
       "archived": false,
       "no": 585,
-      "postOrder": 91,
+      "postOrder": 89,
       "memo": "11/13 Takより素材共有（ギガファイル便・2/21まで）。素材 https://43.gigafile.nu/0221-c420c92acbb14449e498c3f498b91625"
     },
     {
@@ -34227,7 +34227,7 @@
       },
       "archived": false,
       "no": 604,
-      "postOrder": 92,
+      "postOrder": 90,
       "memo": "12/18 Takの決定で12/26投稿に追加。撮影の有無・素材・担当は未確認。"
     }
   ]
