@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-18T08:20:16.769Z",
+    "updatedAt": "2026-12-18T08:29:28.828Z",
     "updatedBy": "管理者",
     "version": 1
   },
@@ -31943,7 +31943,7 @@
       },
       "archived": false,
       "no": 566,
-      "postOrder": 88,
+      "postOrder": 91,
       "memo": "10/13撮影。素材 https://128.gigafile.nu/0122-5486d33489bfffdc08e7ffcd9d7a64d3"
     },
     {
@@ -33015,7 +33015,7 @@
       },
       "archived": false,
       "no": 583,
-      "postOrder": 89,
+      "postOrder": 92,
       "memo": "11/13 Takより素材共有（ギガファイル便・2/21まで）。素材 https://43.gigafile.nu/0221-5abf1d9f5e3acb63389561fce81ca48a"
     },
     {
@@ -33077,7 +33077,7 @@
       },
       "archived": false,
       "no": 584,
-      "postOrder": 92,
+      "postOrder": 90,
       "memo": "11/13 Takより素材共有（ギガファイル便・2/21まで）。素材 https://43.gigafile.nu/0221-28b93343343dfaa00ca4daa71c8e4abd"
     },
     {
@@ -33087,7 +33087,7 @@
       "title": "クルザード ピアノブラック",
       "type": "通常",
       "postDate": "2026-12-19",
-      "currentStatus": "初稿",
+      "currentStatus": "C提出",
       "material": "https://104.gigafile.nu/0205-7c70bceb29a22a61fe6d3239f59256f0",
       "enabledStages": [
         "kikaku",
@@ -33116,12 +33116,12 @@
         "台本": "完了",
         "FB（施工・台本）": "完了",
         "アフレコ": "完了",
-        "初稿": "未着手",
-        "FB": "未着手",
-        "修正": "未着手",
-        "完成": "未着手",
-        "M提出": "未着手",
-        "C提出": "未着手",
+        "初稿": "完了",
+        "FB": "完了",
+        "修正": "完了",
+        "完成": "完了",
+        "M提出": "完了",
+        "C提出": "完了",
         "投稿": "未着手"
       },
       "_userSet": {
@@ -33134,12 +33134,15 @@
           "kikaku": true,
           "satsuei": true,
           "shoko": true,
-          "fb": true
+          "fb": true,
+          "shuusei": true,
+          "kansei": true,
+          "c_teishutsu": true
         }
       },
       "archived": false,
       "no": 585,
-      "postOrder": 90,
+      "postOrder": 88,
       "memo": "11/13 Takより素材共有（ギガファイル便・2/21まで）。素材 https://43.gigafile.nu/0221-c420c92acbb14449e498c3f498b91625"
     },
     {
@@ -34227,7 +34230,7 @@
       },
       "archived": false,
       "no": 604,
-      "postOrder": 91,
+      "postOrder": 89,
       "memo": "12/18 Takの決定で12/26投稿に追加。撮影の有無・素材・担当は未確認。"
     }
   ]
